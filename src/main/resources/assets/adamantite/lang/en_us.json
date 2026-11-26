@@ -1,0 +1,16 @@
+{
+  "item.adamantite.adamantite_ingot": "Adamantite Ingot",
+  "item.adamantite.adamantite_sword": "Adamantite Sword",
+  "item.adamantite.adamantite_pickaxe": "Adamantite Pickaxe",
+  "item.adamantite.adamantite_axe": "Adamantite Axe",
+  "item.adamantite.adamantite_shovel": "Adamantite Shovel",
+  "item.adamantite.adamantite_hoe": "Adamantite Hoe",
+  "item.adamantite.adamantite_helmet": "Adamantite Helmet",
+  "item.adamantite.adamantite_chestplate": "Adamantite Chestplate",
+  "item.adamantite.adamantite_leggings": "Adamantite Leggings",
+  "item.adamantite.adamantite_boots": "Adamantite Boots",
+  "block.adamantite.adamantite_ore": "Adamantite Ore",
+  "block.adamantite.power_dynamite": "Power Dynamite",
+  "block.adamantite.fire_dynamite": "Fire Dynamite",
+  "itemGroup.adamantite": "Adamantite"
+}

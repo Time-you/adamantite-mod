@@ -1,0 +1,16 @@
+{
+  "item.adamantite.adamantite_ingot": "Адамантитовый слиток",
+  "item.adamantite.adamantite_sword": "Адамантитовый меч",
+  "item.adamantite.adamantite_pickaxe": "Адамантитовая кирка",
+  "item.adamantite.adamantite_axe": "Адамантитовый топор",
+  "item.adamantite.adamantite_shovel": "Адамантитовая лопата",
+  "item.adamantite.adamantite_hoe": "Адамантитовая мотыга",
+  "item.adamantite.adamantite_helmet": "Адамантитовый шлем",
+  "item.adamantite.adamantite_chestplate": "Адамантитовый нагрудник",
+  "item.adamantite.adamantite_leggings": "Адамантитовые поножи",
+  "item.adamantite.adamantite_boots": "Адамантитовые ботинки",
+  "block.adamantite.adamantite_ore": "Адамантитовая руда",
+  "block.adamantite.power_dynamite": "Мощный динамит",
+  "block.adamantite.fire_dynamite": "Огненный динамит",
+  "itemGroup.adamantite": "Адамантит"
+}

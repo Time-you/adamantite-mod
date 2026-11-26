@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "adamantite:adamantite_ingot"
+    }
+  },
+  "result": {
+    "item": "adamantite:adamantite_boots",
+    "count": 1
+  }
+}

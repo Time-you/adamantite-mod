@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "adamantite:adamantite_ore"
+  },
+  "result": "adamantite:adamantite_ingot",
+  "experience": 2.0,
+  "cookingtime": 200
+}

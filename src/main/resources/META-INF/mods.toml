@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="adamantite"
+version="1.0.0"
+displayName="Adamantite Mod"
+description='''
+Новая руда сильнее незерита: адамантит.
+Меч, инструменты, броня и два вида улучшенного динамита.
+'''
+
+[[dependencies.adamantite]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.adamantite]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
